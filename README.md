@@ -58,6 +58,11 @@ npm run build     # bundle the frontend into dist/
 npm run package   # check, build, then out/ssh-toggle-<version>.zip and .tar.gz
 ```
 
+### Releasing
+
+Bump  in , commit, then push a matching tag ().
+CI checks that the tag matches the version, builds, and publishes the release with both archives.
+
 ### Layout
 
 | Path | Purpose |
