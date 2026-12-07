@@ -1,0 +1,11 @@
+{
+  "name": "SSH Toggle",
+  "author": "SSH Toggle contributors",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["ssh", "root"],
+    "description": "Start or stop the SSH server from the Quick Access Menu. It never enables SSH at boot.",
+    "image": ""
+  }
+}
