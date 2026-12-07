@@ -60,7 +60,7 @@ npm run package   # check, build, then out/ssh-toggle-<version>.zip and .tar.gz
 
 ### Releasing
 
-Bump  in , commit, then push a matching tag ().
+Bump `version` in `package.json`, commit, then push a matching tag (`git tag v1.0.1 && git push --tags`).
 CI checks that the tag matches the version, builds, and publishes the release with both archives.
 
 ### Layout
@@ -75,6 +75,7 @@ CI checks that the tag matches the version, builds, and publishes the release wi
 | `src/components/` | One component per row; each keeps its own state so a switch redraws only itself |
 | `src/index.tsx` | The panel and plugin definition |
 | `scripts/package.sh` | Builds the release archives in the layout Decky expects |
+| `.github/workflows/release.yml` | Runs `npm run package` on every push and pull request; on a `v*` tag it creates the release and attaches the archives |
 
 ## License
 
