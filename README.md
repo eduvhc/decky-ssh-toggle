@@ -3,6 +3,10 @@
 A [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) plugin that starts and stops the
 SSH server from the Steam Deck's Quick Access Menu.
 
+![SSH Toggle in the Quick Access Menu, on and off](docs/screenshot.png)
+
+Pairs well with [Fit](https://github.com/eduvhc/fit-steam-importer), which syncs your non-Steam games, artwork and collections to the Deck over SSH: switch SSH on, sync, switch it off.
+
 ## Features
 
 - **SSH server** switch: starts or stops the service. It never enables it at boot, so SSH stays off
